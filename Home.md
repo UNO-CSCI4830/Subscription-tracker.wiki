@@ -17,5 +17,5 @@
 * [[Product Backlog]]
 * [[Meeting Minutes]]
 * [[Sprint 1 Documentation]]
-* [[Sprint 2 Documentation]]![alt](url)
+* [[Sprint 2 Documentation]]
 * [[Bug Management]]
