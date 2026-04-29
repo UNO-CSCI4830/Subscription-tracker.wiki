@@ -73,7 +73,7 @@ This page serves as the formal record of our team coordination and weekly Scrum 
 * **Format:** Asynchronous Coordination (Discord)
 * **Status Reports:**
     * **Jared:** Uploaded a 4-minute walkthrough of the application workflow and logic.
-    * **Matt/Maggie/Violet:** Completed and uploaded individual recording segments.
+    * **Matt/Maggie/Violet/Nicholas:** Completed and uploaded individual recording segments.
 * **Reflections:**
     * Team discussed balancing project workload with other coursework; committed to maintaining steady Discord coordination.
 
